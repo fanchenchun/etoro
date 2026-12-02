@@ -48656,14 +48656,14 @@
     "notified": true
   },
   "2026-12-02": {
-    "update_time": "2026-12-02 00:30:09",
+    "update_time": "2026-12-02 09:53:05",
     "cash_balance": {
-      "available_cash_pct": 0.43,
-      "total_invested_pct": 99.57,
+      "available_cash_pct": 0.44,
+      "total_invested_pct": 99.56,
       "yesterday_available_cash_pct": 0.43,
       "yesterday_total_invested_pct": 99.57,
-      "diff": 0.0,
-      "invested_diff": 0.0,
+      "diff": 0.01,
+      "invested_diff": -0.01,
       "has_yesterday": true
     },
     "portfolio": [
@@ -48672,88 +48672,88 @@
         "name": "Vistra Corp",
         "allocation": 4.57,
         "invest_alloc": 4.57,
-        "value_alloc": 2.76,
+        "value_alloc": 2.74,
         "instrument_type": "Stocks",
-        "net_profit": -10.82,
+        "net_profit": -11.28,
         "avg_open_rate": 146.1,
-        "current_rate": 130.29
+        "current_rate": 129.62
       },
       {
         "symbol": "CONSTELLATION",
         "name": "Constellation Energy Corp",
         "allocation": 4.57,
         "invest_alloc": 4.57,
-        "value_alloc": 2.51,
+        "value_alloc": 2.52,
         "instrument_type": "Stocks",
-        "net_profit": -18.6,
+        "net_profit": -18.49,
         "avg_open_rate": 307.97,
-        "current_rate": 250.7
+        "current_rate": 251.02
       },
       {
         "symbol": "SKHYNIX",
         "name": "SK hynix Inc ADR",
         "allocation": 4.5,
         "invest_alloc": 4.5,
-        "value_alloc": 2.47,
+        "value_alloc": 2.49,
         "instrument_type": "Stocks",
-        "net_profit": -18.81,
+        "net_profit": -18.21,
         "avg_open_rate": 163.76,
-        "current_rate": 132.95
+        "current_rate": 133.94
       },
       {
         "symbol": "TSM",
         "name": "Taiwan Semiconductor Manufacturing Co Ltd - ADR",
         "allocation": 4.39,
         "invest_alloc": 4.39,
-        "value_alloc": 8.95,
+        "value_alloc": 9.0,
         "instrument_type": "Stocks",
-        "net_profit": 201.94,
+        "net_profit": 203.58,
         "avg_open_rate": 124.02,
-        "current_rate": 374.46
+        "current_rate": 376.25
       },
       {
         "symbol": "RANGE",
         "name": "Range Resources Corp",
         "allocation": 3.62,
         "invest_alloc": 3.62,
-        "value_alloc": 2.75,
+        "value_alloc": 2.73,
         "instrument_type": "Stocks",
-        "net_profit": 12.21,
+        "net_profit": 11.63,
         "avg_open_rate": 46.22,
-        "current_rate": 51.87
+        "current_rate": 51.6
       },
       {
         "symbol": "EQT",
         "name": "EQT Corp",
         "allocation": 3.56,
         "invest_alloc": 3.56,
-        "value_alloc": 3.38,
+        "value_alloc": 3.33,
         "instrument_type": "Stocks",
-        "net_profit": 40.44,
+        "net_profit": 38.34,
         "avg_open_rate": 37.55,
-        "current_rate": 52.73
+        "current_rate": 51.94
       },
       {
         "symbol": "FCX",
         "name": "Freeport-McMoRan Inc",
         "allocation": 3.46,
         "invest_alloc": 3.46,
-        "value_alloc": 3.09,
+        "value_alloc": 3.08,
         "instrument_type": "Stocks",
-        "net_profit": 32.32,
+        "net_profit": 31.76,
         "avg_open_rate": 39.5,
-        "current_rate": 52.25
+        "current_rate": 52.04
       },
       {
         "symbol": "META.RTH",
         "name": "Meta Platforms Inc",
         "allocation": 3.21,
         "invest_alloc": 3.21,
-        "value_alloc": 2.22,
+        "value_alloc": 2.21,
         "instrument_type": "Stocks",
-        "net_profit": 2.29,
+        "net_profit": 1.78,
         "avg_open_rate": 636.4,
-        "current_rate": 650.97
+        "current_rate": 647.72
       },
       {
         "symbol": "ABX",
@@ -48762,9 +48762,9 @@
         "invest_alloc": 3.09,
         "value_alloc": 3.67,
         "instrument_type": "Stocks",
-        "net_profit": 75.97,
+        "net_profit": 75.87,
         "avg_open_rate": 20.42,
-        "current_rate": 35.93
+        "current_rate": 35.91
       },
       {
         "symbol": "SS",
@@ -48782,11 +48782,11 @@
         "name": "Host Hotels & Resorts Inc",
         "allocation": 2.66,
         "invest_alloc": 2.66,
-        "value_alloc": 2.65,
+        "value_alloc": 2.6,
         "instrument_type": "Stocks",
-        "net_profit": 47.39,
+        "net_profit": 44.96,
         "avg_open_rate": 17.28,
-        "current_rate": 25.47
+        "current_rate": 25.05
       },
       {
         "symbol": "ANTO.L",
@@ -48795,7 +48795,7 @@
         "invest_alloc": 2.29,
         "value_alloc": 1.15,
         "instrument_type": "Stocks",
-        "net_profit": -25.71,
+        "net_profit": -25.73,
         "avg_open_rate": 3701.25,
         "current_rate": 2838.0
       },
@@ -48806,7 +48806,7 @@
         "invest_alloc": 2.26,
         "value_alloc": 2.61,
         "instrument_type": "Stocks",
-        "net_profit": 70.71,
+        "net_profit": 70.52,
         "avg_open_rate": 42.36,
         "current_rate": 69.42
       },
@@ -48817,7 +48817,7 @@
         "invest_alloc": 2.09,
         "value_alloc": 2.49,
         "instrument_type": "Stocks",
-        "net_profit": 76.56,
+        "net_profit": 76.38,
         "avg_open_rate": 637.75,
         "current_rate": 1210.2
       },
@@ -48826,44 +48826,33 @@
         "name": "Micron Technology, Inc.",
         "allocation": 2.01,
         "invest_alloc": 2.01,
-        "value_alloc": 7.35,
+        "value_alloc": 7.47,
         "instrument_type": "Stocks",
-        "net_profit": 441.43,
+        "net_profit": 450.95,
         "avg_open_rate": 131.6,
-        "current_rate": 712.53
+        "current_rate": 724.6
       },
       {
         "symbol": "NEUROCRINE",
         "name": "Neurocrine Biosciences Inc",
         "allocation": 1.92,
         "invest_alloc": 1.92,
-        "value_alloc": 1.89,
+        "value_alloc": 1.9,
         "instrument_type": "Stocks",
-        "net_profit": 45.25,
+        "net_profit": 45.91,
         "avg_open_rate": 114.3,
-        "current_rate": 166.02
+        "current_rate": 166.77
       },
       {
         "symbol": "BLOOM",
         "name": "Bloom Energy Corp",
         "allocation": 1.89,
         "invest_alloc": 1.89,
-        "value_alloc": 1.14,
+        "value_alloc": 1.13,
         "instrument_type": "Stocks",
-        "net_profit": -11.18,
+        "net_profit": -11.61,
         "avg_open_rate": 251.44,
-        "current_rate": 223.32
-      },
-      {
-        "symbol": "VRTX",
-        "name": "Vertex Pharmaceuticals Incorporated",
-        "allocation": 1.8,
-        "invest_alloc": 1.8,
-        "value_alloc": 2.29,
-        "instrument_type": "Stocks",
-        "net_profit": 88.0,
-        "avg_open_rate": 278.61,
-        "current_rate": 523.75
+        "current_rate": 222.28
       },
       {
         "symbol": "D",
@@ -48872,9 +48861,20 @@
         "invest_alloc": 1.8,
         "value_alloc": 1.36,
         "instrument_type": "Stocks",
-        "net_profit": 11.45,
+        "net_profit": 11.33,
         "avg_open_rate": 61.08,
-        "current_rate": 68.07
+        "current_rate": 68.0
+      },
+      {
+        "symbol": "VRTX",
+        "name": "Vertex Pharmaceuticals Incorporated",
+        "allocation": 1.8,
+        "invest_alloc": 1.8,
+        "value_alloc": 2.27,
+        "instrument_type": "Stocks",
+        "net_profit": 86.45,
+        "avg_open_rate": 278.61,
+        "current_rate": 519.47
       },
       {
         "symbol": "NOVO",
@@ -48883,7 +48883,7 @@
         "invest_alloc": 1.74,
         "value_alloc": 0.54,
         "instrument_type": "Stocks",
-        "net_profit": -54.23,
+        "net_profit": -54.28,
         "avg_open_rate": 649.27,
         "current_rate": 285.55
       },
@@ -48892,22 +48892,33 @@
         "name": "Goldman Sachs Group Inc",
         "allocation": 1.65,
         "invest_alloc": 1.65,
-        "value_alloc": 2.59,
+        "value_alloc": 2.6,
         "instrument_type": "Stocks",
-        "net_profit": 131.77,
+        "net_profit": 132.68,
         "avg_open_rate": 364.23,
-        "current_rate": 844.19
+        "current_rate": 847.5
       },
       {
         "symbol": "MSFT",
         "name": "Microsoft",
         "allocation": 1.64,
         "invest_alloc": 1.64,
-        "value_alloc": 2.19,
+        "value_alloc": 2.18,
         "instrument_type": "Stocks",
-        "net_profit": 97.5,
+        "net_profit": 96.68,
         "avg_open_rate": 241.83,
-        "current_rate": 477.57
+        "current_rate": 475.63
+      },
+      {
+        "symbol": "META",
+        "name": "Meta Platforms Inc",
+        "allocation": 1.61,
+        "invest_alloc": 1.61,
+        "value_alloc": 2.53,
+        "instrument_type": "Stocks",
+        "net_profit": 132.81,
+        "avg_open_rate": 277.36,
+        "current_rate": 645.74
       },
       {
         "symbol": "NVTKI.RU",
@@ -48921,24 +48932,13 @@
         "current_rate": 0.64
       },
       {
-        "symbol": "META",
-        "name": "Meta Platforms Inc",
-        "allocation": 1.61,
-        "invest_alloc": 1.61,
-        "value_alloc": 2.55,
-        "instrument_type": "Stocks",
-        "net_profit": 134.7,
-        "avg_open_rate": 277.36,
-        "current_rate": 650.97
-      },
-      {
         "symbol": "BOLIDEN",
         "name": "Boliden AB",
         "allocation": 1.56,
         "invest_alloc": 1.56,
         "value_alloc": 1.61,
         "instrument_type": "Stocks",
-        "net_profit": 54.6,
+        "net_profit": 54.51,
         "avg_open_rate": 316.36,
         "current_rate": 494.0
       },
@@ -48947,22 +48947,22 @@
         "name": "Amazon.com Inc",
         "allocation": 1.52,
         "invest_alloc": 1.52,
-        "value_alloc": 1.02,
+        "value_alloc": 1.05,
         "instrument_type": "Stocks",
-        "net_profit": -0.28,
+        "net_profit": 2.05,
         "avg_open_rate": 257.19,
-        "current_rate": 256.47
+        "current_rate": 262.47
       },
       {
         "symbol": "CNC",
         "name": "Centene Corp",
         "allocation": 1.5,
         "invest_alloc": 1.5,
-        "value_alloc": 0.98,
+        "value_alloc": 0.96,
         "instrument_type": "Stocks",
-        "net_profit": -3.85,
+        "net_profit": -5.03,
         "avg_open_rate": 67.0,
-        "current_rate": 64.42
+        "current_rate": 63.63
       },
       {
         "symbol": "EMAAR",
@@ -48982,9 +48982,31 @@
         "invest_alloc": 1.42,
         "value_alloc": 0.57,
         "instrument_type": "Stocks",
-        "net_profit": -40.64,
+        "net_profit": -40.34,
         "avg_open_rate": 172.16,
-        "current_rate": 102.19
+        "current_rate": 102.71
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com Inc",
+        "allocation": 1.39,
+        "invest_alloc": 1.39,
+        "value_alloc": 1.57,
+        "instrument_type": "Stocks",
+        "net_profit": 66.49,
+        "avg_open_rate": 157.97,
+        "current_rate": 263.0
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "allocation": 1.39,
+        "invest_alloc": 1.39,
+        "value_alloc": 2.9,
+        "instrument_type": "Stocks",
+        "net_profit": 209.67,
+        "avg_open_rate": 50.4,
+        "current_rate": 156.02
       },
       {
         "symbol": "ISHARES",
@@ -48993,31 +49015,9 @@
         "invest_alloc": 1.39,
         "value_alloc": 1.51,
         "instrument_type": "Stocks",
-        "net_profit": 60.35,
+        "net_profit": 59.96,
         "avg_open_rate": 33.1,
-        "current_rate": 53.08
-      },
-      {
-        "symbol": "AMZN",
-        "name": "Amazon.com Inc",
-        "allocation": 1.39,
-        "invest_alloc": 1.39,
-        "value_alloc": 1.53,
-        "instrument_type": "Stocks",
-        "net_profit": 62.36,
-        "avg_open_rate": 157.97,
-        "current_rate": 256.48
-      },
-      {
-        "symbol": "NVDA",
-        "name": "NVIDIA Corporation",
-        "allocation": 1.39,
-        "invest_alloc": 1.39,
-        "value_alloc": 2.93,
-        "instrument_type": "Stocks",
-        "net_profit": 212.53,
-        "avg_open_rate": 50.4,
-        "current_rate": 157.5
+        "current_rate": 52.95
       },
       {
         "symbol": "THALES",
@@ -49026,7 +49026,7 @@
         "invest_alloc": 1.32,
         "value_alloc": 0.75,
         "instrument_type": "Stocks",
-        "net_profit": -15.68,
+        "net_profit": -15.77,
         "avg_open_rate": 263.35,
         "current_rate": 239.8
       },
@@ -49035,22 +49035,22 @@
         "name": "First Solar, Inc.",
         "allocation": 1.21,
         "invest_alloc": 1.21,
-        "value_alloc": 1.15,
+        "value_alloc": 1.18,
         "instrument_type": "Stocks",
-        "net_profit": 40.75,
+        "net_profit": 44.49,
         "avg_open_rate": 105.89,
-        "current_rate": 149.04
+        "current_rate": 153.0
       },
       {
         "symbol": "WALT.RTH",
         "name": "Walt Disney",
         "allocation": 1.2,
         "invest_alloc": 1.2,
-        "value_alloc": 0.99,
+        "value_alloc": 1.0,
         "instrument_type": "Stocks",
-        "net_profit": 22.73,
+        "net_profit": 23.07,
         "avg_open_rate": 106.42,
-        "current_rate": 130.6
+        "current_rate": 130.96
       },
       {
         "symbol": "CHRISTIAN",
@@ -49059,7 +49059,7 @@
         "invest_alloc": 1.14,
         "value_alloc": 0.93,
         "instrument_type": "Stocks",
-        "net_profit": 20.27,
+        "net_profit": 20.25,
         "avg_open_rate": 352.2,
         "current_rate": 430.8
       },
@@ -49068,11 +49068,11 @@
         "name": "Sandisk Corp/DE",
         "allocation": 1.12,
         "invest_alloc": 1.12,
-        "value_alloc": 0.31,
+        "value_alloc": 0.33,
         "instrument_type": "Stocks",
-        "net_profit": -58.89,
+        "net_profit": -56.41,
         "avg_open_rate": 215.23,
-        "current_rate": 88.47
+        "current_rate": 93.82
       },
       {
         "symbol": "ASML",
@@ -49081,9 +49081,9 @@
         "invest_alloc": 1.05,
         "value_alloc": 1.59,
         "instrument_type": "Stocks",
-        "net_profit": 123.27,
+        "net_profit": 124.34,
         "avg_open_rate": 588.62,
-        "current_rate": 1314.22
+        "current_rate": 1320.52
       },
       {
         "symbol": "LDOS",
@@ -49092,9 +49092,9 @@
         "invest_alloc": 0.9,
         "value_alloc": 0.87,
         "instrument_type": "Stocks",
-        "net_profit": 43.2,
+        "net_profit": 42.13,
         "avg_open_rate": 91.3,
-        "current_rate": 130.74
+        "current_rate": 129.76
       },
       {
         "symbol": "UBSG",
@@ -49103,18 +49103,18 @@
         "invest_alloc": 0.87,
         "value_alloc": 2.18,
         "instrument_type": "Stocks",
-        "net_profit": 270.42,
+        "net_profit": 270.13,
         "avg_open_rate": 11.01,
         "current_rate": 38.91
       },
       {
         "symbol": "NKT",
         "name": "Nkt A/S",
-        "allocation": 0.87,
-        "invest_alloc": 0.87,
+        "allocation": 0.86,
+        "invest_alloc": 0.86,
         "value_alloc": 0.97,
         "instrument_type": "Stocks",
-        "net_profit": 65.83,
+        "net_profit": 65.67,
         "avg_open_rate": 473.68,
         "current_rate": 783.0
       },
@@ -49125,9 +49125,9 @@
         "invest_alloc": 0.84,
         "value_alloc": 0.31,
         "instrument_type": "Stocks",
-        "net_profit": -44.82,
+        "net_profit": -45.3,
         "avg_open_rate": 18.58,
-        "current_rate": 10.25
+        "current_rate": 10.16
       },
       {
         "symbol": "ETOR",
@@ -49136,9 +49136,9 @@
         "invest_alloc": 0.81,
         "value_alloc": 0.15,
         "instrument_type": "Stocks",
-        "net_profit": -73.33,
+        "net_profit": -73.42,
         "avg_open_rate": 72.85,
-        "current_rate": 19.43
+        "current_rate": 19.36
       },
       {
         "symbol": "GAMES",
@@ -49147,7 +49147,7 @@
         "invest_alloc": 0.8,
         "value_alloc": 0.43,
         "instrument_type": "Stocks",
-        "net_profit": -20.27,
+        "net_profit": -20.29,
         "avg_open_rate": 19658.68,
         "current_rate": 16120.0
       },
@@ -49158,7 +49158,7 @@
         "invest_alloc": 0.77,
         "value_alloc": 0.48,
         "instrument_type": "Stocks",
-        "net_profit": -8.18,
+        "net_profit": -8.17,
         "avg_open_rate": 72.75,
         "current_rate": 66.84
       },
@@ -49167,11 +49167,22 @@
         "name": "JPMorgan Chase & Co",
         "allocation": 0.67,
         "invest_alloc": 0.67,
-        "value_alloc": 1.46,
+        "value_alloc": 1.45,
         "instrument_type": "Stocks",
-        "net_profit": 219.86,
+        "net_profit": 217.91,
         "avg_open_rate": 101.49,
-        "current_rate": 324.62
+        "current_rate": 322.65
+      },
+      {
+        "symbol": "NOC",
+        "name": "Northrop Grumman Corp",
+        "allocation": 0.66,
+        "invest_alloc": 0.66,
+        "value_alloc": 0.63,
+        "instrument_type": "Stocks",
+        "net_profit": 41.18,
+        "avg_open_rate": 388.1,
+        "current_rate": 547.93
       },
       {
         "symbol": "SAMSUNG",
@@ -49185,37 +49196,26 @@
         "current_rate": 3684.0
       },
       {
-        "symbol": "NOC",
-        "name": "Northrop Grumman Corp",
-        "allocation": 0.66,
-        "invest_alloc": 0.66,
-        "value_alloc": 0.64,
-        "instrument_type": "Stocks",
-        "net_profit": 43.35,
-        "avg_open_rate": 388.1,
-        "current_rate": 556.33
-      },
-      {
         "symbol": "ANTHROPIC",
         "name": "Anthropic 24/7 CFD",
         "allocation": 0.61,
         "invest_alloc": 0.61,
         "value_alloc": 0.39,
         "instrument_type": "Stocks",
-        "net_profit": -5.7,
+        "net_profit": -6.06,
         "avg_open_rate": 115.39,
-        "current_rate": 108.72
+        "current_rate": 108.4
       },
       {
         "symbol": "PROGYNY",
         "name": "Progyny Inc",
         "allocation": 0.6,
         "invest_alloc": 0.6,
-        "value_alloc": 0.9,
+        "value_alloc": 0.89,
         "instrument_type": "Stocks",
-        "net_profit": 119.98,
+        "net_profit": 118.81,
         "avg_open_rate": 16.22,
-        "current_rate": 35.69
+        "current_rate": 35.5
       },
       {
         "symbol": "AGRO",
@@ -49224,9 +49224,9 @@
         "invest_alloc": 0.6,
         "value_alloc": 0.44,
         "instrument_type": "Stocks",
-        "net_profit": 9.18,
+        "net_profit": 8.26,
         "avg_open_rate": 7.63,
-        "current_rate": 8.33
+        "current_rate": 8.26
       },
       {
         "symbol": "DUBAI",
@@ -49240,37 +49240,37 @@
         "current_rate": 2.91
       },
       {
-        "symbol": "ANTHROPIC,",
-        "name": "Anthropic, PBC",
-        "allocation": 0.54,
-        "invest_alloc": 0.54,
-        "value_alloc": 0.4,
-        "instrument_type": "Stocks",
-        "net_profit": 8.99,
-        "avg_open_rate": 99.75,
-        "current_rate": 108.81
-      },
-      {
-        "symbol": "RIOT",
-        "name": "Riot Platforms Inc",
-        "allocation": 0.54,
-        "invest_alloc": 0.54,
-        "value_alloc": 1.06,
-        "instrument_type": "Stocks",
-        "net_profit": 188.29,
-        "avg_open_rate": 6.92,
-        "current_rate": 19.95
-      },
-      {
         "symbol": "HAS",
         "name": "Hasbro Inc",
         "allocation": 0.54,
         "invest_alloc": 0.54,
         "value_alloc": 0.5,
         "instrument_type": "Stocks",
-        "net_profit": 37.99,
+        "net_profit": 35.64,
         "avg_open_rate": 80.73,
-        "current_rate": 111.4
+        "current_rate": 109.5
+      },
+      {
+        "symbol": "ANTHROPIC,",
+        "name": "Anthropic, PBC",
+        "allocation": 0.54,
+        "invest_alloc": 0.54,
+        "value_alloc": 0.4,
+        "instrument_type": "Stocks",
+        "net_profit": 8.67,
+        "avg_open_rate": 99.75,
+        "current_rate": 108.4
+      },
+      {
+        "symbol": "RIOT",
+        "name": "Riot Platforms Inc",
+        "allocation": 0.54,
+        "invest_alloc": 0.54,
+        "value_alloc": 1.04,
+        "instrument_type": "Stocks",
+        "net_profit": 183.96,
+        "avg_open_rate": 6.92,
+        "current_rate": 19.65
       },
       {
         "symbol": "FORTUM",
@@ -49279,20 +49279,9 @@
         "invest_alloc": 0.51,
         "value_alloc": 0.65,
         "instrument_type": "Stocks",
-        "net_profit": 89.05,
+        "net_profit": 88.86,
         "avg_open_rate": 12.11,
         "current_rate": 22.88
-      },
-      {
-        "symbol": "RALPH.RTH",
-        "name": "Ralph Lauren Corp",
-        "allocation": 0.48,
-        "invest_alloc": 0.48,
-        "value_alloc": 0.37,
-        "instrument_type": "Stocks",
-        "net_profit": 15.48,
-        "avg_open_rate": 355.01,
-        "current_rate": 409.97
       },
       {
         "symbol": "ORKLA",
@@ -49301,9 +49290,20 @@
         "invest_alloc": 0.48,
         "value_alloc": 0.47,
         "instrument_type": "Stocks",
-        "net_profit": 44.29,
+        "net_profit": 44.09,
         "avg_open_rate": 79.27,
         "current_rate": 104.8
+      },
+      {
+        "symbol": "RALPH.RTH",
+        "name": "Ralph Lauren Corp",
+        "allocation": 0.48,
+        "invest_alloc": 0.48,
+        "value_alloc": 0.37,
+        "instrument_type": "Stocks",
+        "net_profit": 14.81,
+        "avg_open_rate": 355.01,
+        "current_rate": 407.6
       },
       {
         "symbol": "EMAARDEV",
@@ -49323,9 +49323,9 @@
         "invest_alloc": 0.45,
         "value_alloc": 0.35,
         "instrument_type": "Stocks",
-        "net_profit": 15.23,
+        "net_profit": 13.55,
         "avg_open_rate": 355.78,
-        "current_rate": 409.97
+        "current_rate": 404.0
       },
       {
         "symbol": "LMT",
@@ -49334,20 +49334,20 @@
         "invest_alloc": 0.36,
         "value_alloc": 0.33,
         "instrument_type": "Stocks",
-        "net_profit": 36.32,
+        "net_profit": 37.37,
         "avg_open_rate": 436.05,
-        "current_rate": 594.43
+        "current_rate": 599.0
       },
       {
         "symbol": "XIAOMI",
         "name": "Xiaomi Corp",
         "allocation": 0.35,
         "invest_alloc": 0.35,
-        "value_alloc": 0.4,
+        "value_alloc": 0.39,
         "instrument_type": "Stocks",
-        "net_profit": 67.04,
+        "net_profit": 63.29,
         "avg_open_rate": 15.28,
-        "current_rate": 25.64
+        "current_rate": 25.06
       },
       {
         "symbol": "MC.PA",
@@ -49356,7 +49356,7 @@
         "invest_alloc": 0.32,
         "value_alloc": 0.23,
         "instrument_type": "Stocks",
-        "net_profit": 6.04,
+        "net_profit": 6.03,
         "avg_open_rate": 373.0,
         "current_rate": 397.45
       },
@@ -49367,9 +49367,9 @@
         "invest_alloc": 0.3,
         "value_alloc": 0.19,
         "instrument_type": "Stocks",
-        "net_profit": -6.01,
+        "net_profit": -5.14,
         "avg_open_rate": 398.47,
-        "current_rate": 374.47
+        "current_rate": 377.97
       },
       {
         "symbol": "VISTRA.RTH",
@@ -49378,9 +49378,9 @@
         "invest_alloc": 0.25,
         "value_alloc": 0.15,
         "instrument_type": "Stocks",
-        "net_profit": -12.07,
+        "net_profit": -11.61,
         "avg_open_rate": 148.17,
-        "current_rate": 130.29
+        "current_rate": 130.96
       },
       {
         "symbol": "RHEINMETALL",
@@ -49389,7 +49389,7 @@
         "invest_alloc": 0.15,
         "value_alloc": 0.94,
         "instrument_type": "Stocks",
-        "net_profit": 808.24,
+        "net_profit": 807.41,
         "avg_open_rate": 78.96,
         "current_rate": 771.4
       },
@@ -49398,11 +49398,11 @@
         "name": "Palantir Technologies Inc.",
         "allocation": 0.07,
         "invest_alloc": 0.07,
-        "value_alloc": 0.97,
+        "value_alloc": 0.98,
         "instrument_type": "Stocks",
-        "net_profit": 1852.76,
+        "net_profit": 1865.61,
         "avg_open_rate": 9.19,
-        "current_rate": 179.46
+        "current_rate": 180.66
       }
     ],
     "latest_comment": {
@@ -49417,7 +49417,7 @@
       "raw_content": "Dear fellow investors,\n\nIt has been a couple of stressful months in the markets.\nThe good and bad news is that politicians are waking up to the increasing capabilities of AI.\n\nThere is also a related, but different, growing worry over data centres, including how they can increase electricity prices and cause other local issues.\n\nIdeally, AI is developed in a safe manner, although slower. That is the best outcome for humanity and the portfolio in the long term.\n \nDifferent companies that are in the 'AI value chain' or in the 'data centre business' now have very different profiles for profitability in the future.\nSome have been deservedly knocked down in price, as the political winds have changed and as the interest rate outlook has worsened, among other factors.\n\nAcross scenarios, I evaluate that it is best to have a sizeable part of the portfolio invested in the AI value chain, with a bias towards manufacturing companies. This is complemented by having more companies that can do well in scenarios where AI growth is hampered, and in general having more companies with low debt ratios that are less exposed to higher interest rates. \n\nBest regards,\nJeppe Kirk Bonde",
       "content": "Dear fellow investors,\n\nIt has been a couple of stressful months in the markets.\nThe good and bad news is that politicians are waking up to the increasing capabilities of AI.\n\nThere is also a related, but different, growing worry over data centres, including how they can increase electricity prices and cause other local issues.\n\nIdeally, AI is developed in a safe manner, although slower. That is the best outcome for humanity and the portfolio in the long term.\n \nDifferent companies that are in the 'AI value chain' or in the 'data centre business' now have very different profiles for profitability in the future.\nSome have been deservedly knocked down in price, as the political winds have changed and as the interest rate outlook has worsened, among other factors.\n\nAcross scenarios, I evaluate that it is best to have a sizeable part of the portfolio invested in the AI value chain, with a bias towards manufacturing companies. This is complemented by having more companies that can do well in scenarios where AI growth is hampered, and in general having more companies with low debt ratios that are less exposed to higher interest rates. \n\nBest regards,\nJeppe Kirk Bonde",
       "content_html": "Dear fellow investors,\n\nIt has been a couple of stressful months in the markets.\nThe good and bad news is that politicians are waking up to the increasing capabilities of AI.\n\nThere is also a related, but different, growing worry over data centres, including how they can increase electricity prices and cause other local issues.\n\nIdeally, AI is developed in a safe manner, although slower. That is the best outcome for humanity and the portfolio in the long term.\n \nDifferent companies that are in the 'AI value chain' or in the 'data centre business' now have very different profiles for profitability in the future.\nSome have been deservedly knocked down in price, as the political winds have changed and as the interest rate outlook has worsened, among other factors.\n\nAcross scenarios, I evaluate that it is best to have a sizeable part of the portfolio invested in the AI value chain, with a bias towards manufacturing companies. This is complemented by having more companies that can do well in scenarios where AI growth is hampered, and in general having more companies with low debt ratios that are less exposed to higher interest rates. \n\nBest regards,\nJeppe Kirk Bonde",
-      "likes_count": 132,
+      "likes_count": 133,
       "comments_count": 56,
       "shares_count": 0,
       "post_url": "https://www.etoro.com/zh-tw/people/jeppekirkbonde",
@@ -49430,15 +49430,17 @@
       "new_count": 0,
       "closed_count": 0,
       "increased_count": 0,
-      "decreased_count": 0,
-      "unchanged_count": 67,
+      "decreased_count": 1,
+      "unchanged_count": 66,
       "new_symbols": [],
       "closed_symbols": [],
       "increased_symbols": [],
-      "decreased_symbols": [],
-      "has_significant_changes": false
+      "decreased_symbols": [
+        "NKT"
+      ],
+      "has_significant_changes": true
     },
-    "ai_summary": "【今日持倉持穩】jeppekirkbonde 今日投資組合維持穩定，各主要美股持倉比重未見顯著增減，整體維持原有之科技巨頭與主題成長股長期配置架構。目前前三大核心配置為：VISTRA (4.57%)、CONSTELLATION (4.57%)、SKHYNIX (4.5%)。",
+    "ai_summary": "【今日調倉焦點】\n• 減碼：NKT (-0.01% ➔ 0.86%)\n\n【策略觀點與板塊輪動】\n目前總持股維持 67 檔，在控制標的數量的同時持續優化內部比重。未投資現金水位為 0.44% (變動 +0.01%)，整體部位攻守兼備並保留充裕機動性。",
     "notified": true
   }
 }
