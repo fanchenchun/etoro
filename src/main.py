@@ -18,6 +18,8 @@ import logging
 import argparse
 import shutil
 from datetime import datetime, timezone, timedelta
+from typing import Tuple
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 from dotenv import load_dotenv
 
 # 台灣時區 (UTC+8)
@@ -27,6 +29,65 @@ TAIPEI_TZ = timezone(timedelta(hours=8))
 def get_taipei_now() -> datetime:
     """取得台灣時區 (UTC+8) 的當前時間"""
     return datetime.now(TAIPEI_TZ)
+
+
+def get_ny_time(dt: datetime) -> datetime:
+    """
+    將時間轉換為美東時區 (America/New_York，自動處理 EDT/EST 夏令冬令切換)。
+    若系統未安裝 tzdata (例如部分 Windows 環境)，自動降級使用標準美國日光節約規則。
+    """
+    dt_utc = dt.astimezone(timezone.utc)
+    try:
+        return dt_utc.astimezone(ZoneInfo("America/New_York"))
+    except ZoneInfoNotFoundError:
+        year = dt_utc.year
+        # 美國夏令時間規則: 3 月第二個週日 02:00 EST (07:00 UTC) ~ 11 月第一個週日 02:00 EDT (06:00 UTC)
+        mar_first = datetime(year, 3, 1, tzinfo=timezone.utc)
+        days_to_mar_sun = (6 - mar_first.weekday()) % 7
+        dst_start = mar_first + timedelta(days=days_to_mar_sun + 7, hours=7)
+
+        nov_first = datetime(year, 11, 1, tzinfo=timezone.utc)
+        days_to_nov_sun = (6 - nov_first.weekday()) % 7
+        dst_end = nov_first + timedelta(days=days_to_nov_sun, hours=6)
+
+        if dst_start <= dt_utc < dst_end:
+            return dt_utc.astimezone(timezone(timedelta(hours=-4), name="EDT"))
+        return dt_utc.astimezone(timezone(timedelta(hours=-5), name="EST"))
+
+
+def check_market_close_window(now_taipei: datetime, buffer_minutes: int = 30) -> Tuple[bool, str]:
+    """
+    檢查當前時間是否位於允許執行「每日收盤追蹤排程」的安全時間窗內：
+    1. 僅允許台灣時間週二至週六 (對應美股週一至週五交易日隔日)。
+    2. 必須晚於美股常規盤收盤時間 (美東 16:00) + 結算緩衝時間 (預設 30 分鐘，即美東 16:30)：
+       - 美東夏令 (EDT): 台灣時間 04:30 後
+       - 美東冬令 (EST): 台灣時間 05:30 後
+    防止延遲跨過台灣午夜 00:00 的前一日排程在美股盤中提前抓取並誤發當日通知。
+    """
+    weekday_names = ["週一", "週二", "週三", "週四", "週五", "週六", "週日"]
+    tw_wd = now_taipei.weekday()
+    if tw_wd not in (1, 2, 3, 4, 5):
+        return (
+            False,
+            f"今日為台灣時間{weekday_names[tw_wd]} ({now_taipei.strftime('%Y-%m-%d %H:%M')})，非美股交易日隔日，排程自動跳過。"
+        )
+
+    now_ny = get_ny_time(now_taipei)
+    tz_label = now_ny.tzname() or "ET"
+    close_ready_total_min = 16 * 60 + buffer_minutes
+    close_ready_hour, close_ready_min = divmod(close_ready_total_min, 60)
+
+    # 若美東日期仍落後台灣日期一日，且尚未到達美東 16:00 + buffer_minutes，代表美股尚未收盤或仍在結算緩衝期
+    if now_ny.date() < now_taipei.date() and (now_ny.hour, now_ny.minute) < (close_ready_hour, close_ready_min):
+        ready_ny = now_ny.replace(hour=close_ready_hour, minute=close_ready_min, second=0, microsecond=0)
+        ready_taipei = ready_ny.astimezone(TAIPEI_TZ)
+        return (
+            False,
+            f"目前為台灣時間 {now_taipei.strftime('%Y-%m-%d %H:%M')} (美東 {now_ny.strftime('%Y-%m-%d %H:%M')} {tz_label})，"
+            f"美股尚未收盤或尚在結算緩衝期（預計台灣時間 {ready_taipei.strftime('%H:%M')} 後開放排程執行）。"
+        )
+
+    return True, "OK"
 
 if sys.platform == "win32" and hasattr(sys.stdout, "reconfigure"):
     try:
@@ -365,7 +426,8 @@ def main():
     parser.add_argument("--no-headless", action="store_true", help="顯示瀏覽器視窗")
     parser.add_argument("--dry-run", action="store_true", help="試運行不儲存歷史資料")
     parser.add_argument("--no-notify", action="store_true", help="跳過發送推播通知")
-    parser.add_argument("--force-notify", action="store_true", help="強制重新發送推播通知 (忽略今日已通知標記)")
+    parser.add_argument("--force-notify", action="store_true", help="強制重新發送推播通知 (忽略今日已通知標記與美股收盤時間檢查)")
+    parser.add_argument("--ignore-market-hours", action="store_true", help="忽略美股收盤時間閘門 (手動補跑或測試時使用)")
     parser.add_argument("--pages-url", default=os.getenv("PAGES_URL") or "https://fanchenchun.github.io/etoro/", help="GitHub Pages 網址")
 
     args = parser.parse_args()
@@ -378,6 +440,14 @@ def main():
 
     now_taipei = get_taipei_now()
     today_date = now_taipei.strftime("%Y-%m-%d")
+
+    # 0. 美股收盤時間閘門 (防止延遲跨日的排程在美股尚未收盤前提前執行並誤發當日通知)
+    if not args.force_notify and not args.ignore_market_hours and not args.mock:
+        allowed, reason = check_market_close_window(now_taipei)
+        if not allowed:
+            logger.info(f"⏳ [收盤時間閘門] {reason}")
+            logger.info("⚡ 本次排程安全退出，避免抓取盤中資料並提前標記今日已通知 (手動執行請加 --ignore-market-hours 或 --force-notify)。")
+            return
 
     # 檢查是否所有目標在今日都已成功發送過通知 (排程快速跳過機制，防重複發信與重試省額度)
     if not args.force_notify and not args.no_notify and not args.dry_run:

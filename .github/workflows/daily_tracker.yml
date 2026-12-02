@@ -2,14 +2,13 @@ name: eToro Portfolio Daily Tracker
 
 on:
   schedule:
-    # 台灣時間週二至週六 (對應美股週一至週五交易日隔天清晨)
-    # 主要排程: 台灣時間 08:00 (UTC 00:00)
-    # 備用重試排程: 08:30, 09:00, 09:30, 10:00 (若 08:00 已成功執行並送出通知，後續重試將自動安全秒速退出，絕不重複發信)
-    - cron: '0 0 * * 2-6'   # 台灣時間 08:00 (主要)
-    - cron: '30 0 * * 2-6'  # 台灣時間 08:30 (備用重試 1)
-    - cron: '0 1 * * 2-6'   # 台灣時間 09:00 (備用重試 2)
-    - cron: '30 1 * * 2-6'  # 台灣時間 09:30 (備用重試 3)
-    - cron: '0 2 * * 2-6'   # 台灣時間 10:00 (備用重試 4)
+    # 台灣時間週二至週六 (對應美股週一至週五交易日隔日收盤後)
+    # 刻意避開全球最擁擠的 UTC 00:00 及整點/半點尖峰，提早於美股收盤緩衝後以冷門分鐘數觸發：
+    # - 美股夏令收盤 04:00 (緩衝後 04:30) / 冬令收盤 05:00 (緩衝後 05:30)
+    # 若主排程已成功執行並送出通知，後續備用重試將自動安全退出，絕不重複發信
+    - cron: '47 21 * * 1-5'  # 台灣時間週二至週六 05:47 (主要，避開 UTC 00:00 尖峰)
+    - cron: '13 23 * * 1-5'  # 台灣時間週二至週六 07:13 (備用重試 1，避開 UTC 00:00 尖峰)
+    - cron: '37 0 * * 2-6'   # 台灣時間週二至週六 08:37 (備用重試 2，最後保險)
   workflow_dispatch: # 支援在 GitHub 網頁上手動觸發執行
     inputs:
       force_notify:
@@ -17,6 +16,10 @@ on:
         required: false
         type: boolean
         default: true
+
+concurrency:
+  group: etoro-daily-tracker
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -64,10 +67,14 @@ jobs:
           NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           FORCE_NOTIFY: ${{ github.event_name == 'workflow_dispatch' && (inputs.force_notify != false) }}
+          IGNORE_MARKET_HOURS: ${{ github.event_name == 'workflow_dispatch' }}
         run: |
           EXTRA_ARGS=""
           if [ "$FORCE_NOTIFY" = "true" ]; then
-            EXTRA_ARGS="--force-notify"
+            EXTRA_ARGS="$EXTRA_ARGS --force-notify"
+          fi
+          if [ "$IGNORE_MARKET_HOURS" = "true" ]; then
+            EXTRA_ARGS="$EXTRA_ARGS --ignore-market-hours"
           fi
 
           # 執行追蹤程序，具備單次 Job 內部重試 (最多嘗試 2 次，間隔 30 秒)
