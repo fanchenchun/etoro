@@ -2,17 +2,20 @@ name: eToro Portfolio Daily Tracker
 
 on:
   schedule:
-    # 台灣時間週二至週六 (對應美股週一至週五交易日隔日收盤後)
-    # 刻意避開全球最擁擠的 UTC 00:00 及整點/半點尖峰，提早於美股收盤緩衝後以冷門分鐘數觸發：
-    # - 美股夏令收盤 04:00 (緩衝後 04:30) / 冬令收盤 05:00 (緩衝後 05:30)
-    # 若主排程已成功執行並送出通知，後續備用重試將自動安全退出，絕不重複發信
-    - cron: '47 21 * * 1-5'  # 台灣時間週二至週六 05:47 (主要，避開 UTC 00:00 尖峰)
-    - cron: '13 23 * * 1-5'  # 台灣時間週二至週六 07:13 (備用重試 1，避開 UTC 00:00 尖峰)
-    - cron: '37 0 * * 2-6'   # 台灣時間週二至週六 08:37 (備用重試 2，最後保險)
-  workflow_dispatch: # 支援在 GitHub 網頁上手動觸發執行
+    # 台灣時間週二至週六 11:00~12:00 (對應美股週一至週五交易日隔日早上)
+    # 主力排程改由外部 Google Apps Script (scripts/gas_trigger.gs) 透過 workflow_dispatch 準時觸發；
+    # 此處保留 GitHub 內建排程作為備援 (若主力已成功執行並寄信，備援將自動安全跳過，絕不重複發信)
+    - cron: '23 3 * * 2-6'   # 台灣時間週二至週六 11:23 (GitHub 內建備援 1)
+    - cron: '47 3 * * 2-6'   # 台灣時間週二至週六 11:47 (GitHub 內建備援 2)
+  workflow_dispatch: # 支援手動觸發與外部定時器 (如 Google Apps Script) 準時呼叫
     inputs:
       force_notify:
-        description: '強制發送推播通知 (忽略今日已通知標記)'
+        description: '強制發送推播通知 (忽略今日已通知標記；外部排程請傳 false)'
+        required: false
+        type: boolean
+        default: true
+      ignore_market_hours:
+        description: '忽略美股收盤與休市日時間閘門 (手動補跑用；外部排程請傳 false)'
         required: false
         type: boolean
         default: true
@@ -66,8 +69,8 @@ jobs:
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-          FORCE_NOTIFY: ${{ github.event_name == 'workflow_dispatch' && (inputs.force_notify != false) }}
-          IGNORE_MARKET_HOURS: ${{ github.event_name == 'workflow_dispatch' }}
+          FORCE_NOTIFY: ${{ github.event_name == 'workflow_dispatch' && inputs.force_notify == true }}
+          IGNORE_MARKET_HOURS: ${{ github.event_name == 'workflow_dispatch' && inputs.ignore_market_hours == true }}
         run: |
           EXTRA_ARGS=""
           if [ "$FORCE_NOTIFY" = "true" ]; then
